@@ -1,0 +1,34 @@
+Add a favicon and site icons to my website.
+
+The icon files are in this zip. Please:
+
+1. Copy these files into the site's public folder (the folder that serves
+   files at the root of the site, usually "public"):
+   favicon.ico
+   favicon-16x16.png
+   favicon-32x32.png
+   favicon-48x48.png
+   apple-touch-icon.png
+   icon-192.png
+   icon-512.png
+   site.webmanifest
+
+2. Add these tags inside the <head> of every page. If the site uses a shared
+   layout or a framework with its own metadata or icon system (like Next.js),
+   use that instead so it applies site-wide:
+
+   <link rel="icon" href="/favicon.ico" sizes="any">
+   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+   <link rel="manifest" href="/site.webmanifest">
+   <meta name="theme-color" content="#6E7052">
+
+3. Remove or replace any existing default favicon (for example a Vercel or
+   Next.js favicon.ico in the app folder) so it doesn't override this one.
+
+4. Do not change anything else on the site. Tell me which files you changed,
+   then I'll push it live.
+
+bhfl-butterfly-logo-1024.png is the large version. Do not add it to the site
+unless I ask; it's for social profiles and other uses.
