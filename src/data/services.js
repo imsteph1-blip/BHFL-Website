@@ -62,7 +62,7 @@ export const serviceDetails = [
       'You want photos and honest updates while you are away',
     ],
 
-    startingAt: 'Overnight care from $100 a night for dogs and $90 a night for cats. Drop-in visits from $30. [confirm all prices before launch]',
+    startingAt: 'Overnight care from $100 a night for dogs and $90 a night for cats. Drop-in visits from $30.',
 
     honestNote:
       'We give medication by mouth, ear, eye, skin and food. We do not give injections or fluids under the skin, and we do not take on anything that belongs in a vet’s hands. If your animal needs that kind of care, we will say so up front.',
@@ -107,7 +107,7 @@ export const serviceDetails = [
       },
       {
         title: 'Snowbird stays',
-        text: 'Longer stretches through the season, with a routine we agree on before you leave. [confirm whether you want to offer season-long arrangements]',
+        text: 'Longer stretches through the season, with a routine we agree on before you leave.',
       },
     ],
 
@@ -118,7 +118,7 @@ export const serviceDetails = [
       'You are a snowbird and want eyes on the place through the season',
     ],
 
-    startingAt: 'Home watch from $80 a night. [confirm all prices before launch]',
+    startingAt: 'Home watch from $80 a night.',
 
     honestNote:
       'Full property management is something we are growing into, not something we offer yet. We are not contractors and we do not oversee repairs or trades. What we do now is keep a home lived in, looked after and honestly reported on while you are gone.',
@@ -173,7 +173,7 @@ export const serviceDetails = [
       'You would rather someone noticed early when an animal looks off',
     ],
 
-    startingAt: 'Farm and homestead care from $10 a day, added to a stay. Quoted properly after the meet-and-greet. [confirm all prices before launch]',
+    startingAt: 'Farm and homestead care from $10 a day, added to a stay. Quoted properly after the meet-and-greet.',
 
     honestNote:
       'We are caretakers, not vets. That means no injections, no hoof or medical work, no milking, no birthing, and no handling large animals on our own. If something needs more than we can give, we will tell you plainly and help you find the right hands.',
@@ -214,7 +214,7 @@ export const serviceDetails = [
       },
       {
         title: 'Two of us on long trips',
-        text: 'Whenever we can manage it, both of us come. One drives and one stays with the animals. [confirm how you want to word this]',
+        text: 'Whenever we can manage it, both of us come. One drives and one stays with the animals.',
       },
       {
         title: 'Care waiting at the other end',
@@ -235,7 +235,7 @@ export const serviceDetails = [
   },
 ];
 
-/** The seven questions people actually ask. */
+/** The questions people actually ask. */
 export const faqs = [
   {
     q: 'Do you stay overnight in our home?',
@@ -243,7 +243,7 @@ export const faqs = [
   },
   {
     q: 'Will both of you be there?',
-    a: 'On overnight stays, both of us come. [confirm] That means two sets of hands for your animals and a home that is rarely empty. On shorter drop-in visits it is usually one of us.',
+    a: 'We work most stays together. That means two sets of hands for your animals and a home that is rarely empty. On shorter drop-in visits it is usually one of us.',
   },
   {
     q: 'Can you give medications?',
@@ -260,9 +260,5 @@ export const faqs = [
   {
     q: 'What happens in an emergency?',
     a: 'We call you first, and we keep going until we reach you. If we cannot, we take your animal to the vet you have named and follow the instructions you left us. We would rather be cautious than wait.',
-  },
-  {
-    q: 'Are you insured?',
-    a: '[confirm: add insurance details here before the site goes live, including the carrier and what it covers.]',
   },
 ];

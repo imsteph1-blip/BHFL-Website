@@ -44,7 +44,6 @@ const hasPhoto = existsSync(`public/images/photos/${src}`);
         class="photo__placeholder"
         role="img"
         aria-label={alt || 'Photo coming soon'}
-        title={`Waiting for ${src}`}
         data-photo={src}
       >
         <span class="photo__note">Photo coming soon</span>

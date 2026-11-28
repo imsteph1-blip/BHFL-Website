@@ -49,11 +49,10 @@ const slots = [
             <li>
               <figure class="card">
                 <blockquote class="card__quote">
-                  <p>[Paste real review here]</p>
+                  <p>Review coming soon.</p>
                 </blockquote>
                 <figcaption class="card__by">
-                  <span class="card__name">[Client name]</span>
-                  <span class="card__meta">[Town] &middot; {slot.service}</span>
+                  <span class="card__meta">{slot.service}</span>
                 </figcaption>
               </figure>
             </li>
@@ -64,6 +63,8 @@ const slots = [
   </section>
 
   {/* Room for a Google reviews link later -------------------------------- */}
+  {/* Hidden until the Google Business Profile link is ready. Change false to true to show it. */}
+  {false && (
   <section class="section band-cream center">
     <div class="wrap wrap--narrow">
       <p class="eyebrow">Read more</p>
@@ -78,6 +79,7 @@ const slots = [
       </p>
     </div>
   </section>
+  )}
 
   <ClosingCta
     heading="We would love to be your people."

@@ -10,17 +10,17 @@
 import Photo from './Photo.astro';
 
 // Three empty slots, waiting for real words.
-const slots = [1, 2, 3].map((n) => ({
-  quote: '[Paste real review here]',
-  name: '[Client name]',
-  detail: '[Town, and what we cared for]',
+const slots = [1].map((n) => ({
+  quote: 'Kind words from our families are coming soon.',
+  name: '',
+  detail: '',
   photo: `review-${n}.jpg`,
 }));
 ---
 
 <div class="quotes">
   <div class="quotes__head">
-    <p class="quotes__counter" data-counter>01 / {String(slots.length).padStart(2, '0')}</p>
+    {slots.length > 1 && <p class="quotes__counter" data-counter>01 / {String(slots.length).padStart(2, '0')}</p>}
     <p class="eyebrow quotes__label">Kind words from our families</p>
   </div>
 
@@ -38,6 +38,7 @@ const slots = [1, 2, 3].map((n) => ({
         ))
       }
 
+      {slots.length > 1 && (
       <div class="quotes__controls">
         <button type="button" class="quotes__arrow" data-prev>
           <span aria-hidden="true">&larr;</span>
@@ -48,6 +49,7 @@ const slots = [1, 2, 3].map((n) => ({
           <span class="visually-hidden">Next review</span>
         </button>
       </div>
+      )}
     </div>
 
     <div class="quotes__media">
@@ -173,10 +175,10 @@ const slots = [1, 2, 3].map((n) => ({
       current = (index + total) % total;
       slides.forEach((slide, i) => (slide.hidden = i !== current));
       photos.forEach((photo, i) => (photo.hidden = i !== current));
-      counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+      if (counter) counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
     }
 
-    box.querySelector('[data-prev]').addEventListener('click', () => show(current - 1));
-    box.querySelector('[data-next]').addEventListener('click', () => show(current + 1));
+    box.querySelector('[data-prev]')?.addEventListener('click', () => show(current - 1));
+    box.querySelector('[data-next]')?.addEventListener('click', () => show(current + 1));
   });
 </script>
