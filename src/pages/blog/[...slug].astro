@@ -40,6 +40,7 @@ const formatDate = (date) =>
     photo={post.data.photo ?? 'blog-placeholder.jpg'}
     photoAlt={post.data.photoAlt ?? ''}
     art="lily"
+    pattern
   />
 
   <article class="section">
@@ -48,7 +49,7 @@ const formatDate = (date) =>
     </div>
   </article>
 
-  <section class="section band-cream center">
+  <section class="section band-khaki center">
     <div class="wrap wrap--narrow">
       <a class="bracket-link" href="/blog/" data-label="all notes">
         <span class="bracket-link__arrow"></span>
@@ -59,6 +60,7 @@ const formatDate = (date) =>
   <ClosingCta
     heading="Have a question about your own animals?"
     line="Ask us. A free meet-and-greet comes before every first booking."
+    pattern
   />
 </Base>
 

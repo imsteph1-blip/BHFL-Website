@@ -34,6 +34,7 @@ const others = serviceDetails.filter((s) => s.slug !== service.slug);
     photo={service.photo}
     photoAlt={service.photoAlt}
     art={service.art}
+    pattern
   />
 
   {/* What this is ------------------------------------------------------- */}
@@ -90,8 +91,8 @@ const others = serviceDetails.filter((s) => s.slug !== service.slug);
   </section>
 
   {/* Pricing ------------------------------------------------------------- */}
-  <section class="section band-khaki center">
-    <div class="wrap wrap--narrow">
+  <section class="section pattern-toile center">
+    <div class="wrap wrap--narrow ivory-card">
       <p class="eyebrow">Starting from</p>
       <p class="price">{service.startingAt}</p>
       <p class="price__note">
@@ -105,14 +106,14 @@ const others = serviceDetails.filter((s) => s.slug !== service.slug);
   </section>
 
   {/* A review ------------------------------------------------------------ */}
-  <section class="section">
+  <section class="section band-khaki">
     <div class="wrap wrap--narrow">
       <ReviewSlot label={`${service.name} clients`} />
     </div>
   </section>
 
   {/* The other services --------------------------------------------------- */}
-  <section class="section band-cream">
+  <section class="section band-white">
     <div class="wrap">
       <p class="eyebrow center">Also from us</p>
       <ul class="others">
@@ -135,7 +136,7 @@ const others = serviceDetails.filter((s) => s.slug !== service.slug);
     </div>
   </section>
 
-  <ClosingCta />
+  <ClosingCta pattern />
 </Base>
 
 <style>
@@ -245,14 +246,14 @@ const others = serviceDetails.filter((s) => s.slug !== service.slug);
     font-family: var(--font-display);
     font-size: clamp(1.4rem, 3.4vw, 2.1rem);
     line-height: 1.35;
-    color: var(--cream);
+    color: var(--olive-ink);
   }
 
   .price__note {
     max-width: 44ch;
     margin-inline: auto;
     font-size: 0.9rem;
-    color: rgba(244, 239, 227, 0.88);
+    color: var(--charcoal);
   }
 
   .price__actions {
