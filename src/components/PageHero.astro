@@ -14,11 +14,12 @@ const {
   photo,
   photoAlt = '',
   art = 'butterfly-front',
+  pattern = false,
 } = Astro.props;
 ---
 
-<section class="page-hero">
-  <Photo src={photo} alt={photoAlt} fill loading="eager" />
+<section class:list={["page-hero", { "pattern-floral page-hero--pattern": pattern }]}>
+  {!pattern && <Photo src={photo} alt={photoAlt} fill loading="eager" />}
   <div class="page-hero__scrim"></div>
 
   <div class="page-hero__inner wrap wrap--narrow">
@@ -53,6 +54,16 @@ const {
       rgba(40, 38, 30, 0.46) 0%,
       rgba(40, 38, 30, 0.32) 50%,
       rgba(40, 38, 30, 0.5) 100%
+    );
+  }
+
+  /* With the floral pattern: a soft glow behind the words instead of a dark wash. */
+  .page-hero--pattern .page-hero__scrim {
+    background: radial-gradient(
+      ellipse 55% 60% at 50% 50%,
+      rgba(78, 72, 54, 0.8) 0%,
+      rgba(78, 72, 54, 0.48) 55%,
+      rgba(40, 38, 30, 0.22) 100%
     );
   }
 

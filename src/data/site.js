@@ -85,7 +85,7 @@ export const business = {
   verseRef: '1 John 4:19',
 
   trust: [
-    '13+ years caring for animals',
+    '14+ years caring for animals',
     '100+ stays',
     '5-star reviews',
   ],

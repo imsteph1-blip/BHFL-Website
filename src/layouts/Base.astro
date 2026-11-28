@@ -13,8 +13,8 @@ import { business } from '../data/site.js';
 const {
   title,
   description,
-  // TODO confirm the announcement wording before launch
-  announcement = 'Now booking holiday stays',
+  // Leave empty to hide the bar. Add wording here to show it again.
+  announcement = '',
 } = Astro.props;
 
 const fullTitle = `${title} | ${business.name}`;

@@ -14,17 +14,18 @@ const {
   line = 'Free meet-and-greet before every first booking. No deposit needed to talk.',
   photo = 'closing-cta.jpg',
   art = 'butterfly-lily-wide',
+  pattern = false,
 } = Astro.props;
 ---
 
-<section class="closing">
-  <Photo src={photo} alt="" fill />
-  <div class="closing__scrim"></div>
+<section class:list={["closing", { "pattern-linen closing--card": pattern }]}>
+  {!pattern && <Photo src={photo} alt="" fill />}
+  {!pattern && <div class="closing__scrim"></div>}
 
-  <div class="closing__inner wrap wrap--narrow center">
+  <div class:list={["closing__inner wrap wrap--narrow center", { "ivory-card": pattern }]}>
     <img
       class="closing__art art"
-      src={`/images/brand/prepared/${art}-cream.png`}
+      src={`/images/brand/prepared/${art}-${pattern ? 'olive' : 'cream'}.png`}
       alt=""
       aria-hidden="true"
     />
@@ -105,6 +106,40 @@ const {
     letter-spacing: 0.1em;
     color: var(--cream);
     text-decoration: none;
+  }
+
+  /* Linen floral version: dark words on an ivory card. */
+  .closing--card {
+    min-height: 0;
+  }
+
+  .closing--card .closing__inner {
+    max-width: 640px;
+    color: var(--charcoal);
+  }
+
+  .closing--card h2 {
+    color: var(--olive-ink);
+    text-shadow: none;
+  }
+
+  .closing--card .closing__line {
+    color: var(--charcoal);
+  }
+
+  .closing--card .btn {
+    border-color: var(--olive);
+    color: var(--olive-ink);
+  }
+
+  .closing--card .btn:hover {
+    background: var(--olive);
+    color: #f7f3e9;
+  }
+
+  .closing--card .closing__phone,
+  .closing--card .closing__phone:hover {
+    color: var(--olive-ink);
   }
 
   .closing__phone:hover {

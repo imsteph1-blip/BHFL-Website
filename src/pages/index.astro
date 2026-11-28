@@ -20,8 +20,7 @@ import { business } from '../data/site.js';
   description="In-home pet and property caretaking in Coeur d'Alene, Hayden, Post Falls, Sandpoint and across North Idaho. We stay in your home and care for what you love like it's our own."
 >
   {/* 3. Hero ------------------------------------------------------------ */}
-  <section class="hero">
-    <Photo src="hero-home.jpg" alt="" fill loading="eager" />
+  <section class="hero pattern-floral">
     <div class="hero__scrim"></div>
 
     <div class="hero__inner wrap">
@@ -35,9 +34,6 @@ import { business } from '../data/site.js';
       <p class="hero__line">
         We stay in your home and care for what you love like it&rsquo;s our own.
       </p>
-      <a class="hero__down" href="#caretaker">
-        <span>[meet us]</span>
-      </a>
     </div>
   </section>
 
@@ -51,7 +47,7 @@ import { business } from '../data/site.js';
   </section>
 
   {/* 5. Caretaker, not sitter ------------------------------------------- */}
-  <section class="section" id="caretaker">
+  <section class="section band-white" id="caretaker">
     <div class="wrap split">
       <div class="split__media">
         <figure class="collage">
@@ -111,7 +107,7 @@ import { business } from '../data/site.js';
   </section>
 
   {/* 6. What we believe ------------------------------------------------- */}
-  <section class="section--tall band-khaki believe">
+  <section class="section--tall pattern-toile believe">
     <div class="believe__float believe__float--left">
       <Photo src="believe-left.jpg" alt="" ratio="3 / 4" tone="dark" />
     </div>
@@ -119,7 +115,7 @@ import { business } from '../data/site.js';
       <Photo src="believe-right.jpg" alt="" ratio="3 / 4" tone="dark" />
     </div>
 
-    <div class="wrap wrap--narrow center believe__inner">
+    <div class="wrap wrap--narrow center believe__inner ivory-card">
       <p class="eyebrow">What we believe</p>
       <h2>Every home and every animal is entrusted to us</h2>
       <p>
@@ -183,14 +179,16 @@ import { business } from '../data/site.js';
   </section>
 
   {/* 9. Reviews --------------------------------------------------------- */}
-  <section class="section">
+  <section class="section pattern-floral">
     <div class="wrap">
-      <Testimonials />
+      <div class="ivory-card">
+        <Testimonials />
+      </div>
     </div>
   </section>
 
   {/* 10. Where we serve -------------------------------------------------- */}
-  <section class="section band-cream">
+  <section class="section band-white">
     <div class="wrap wrap--narrow center">
       <p class="eyebrow">Where we serve</p>
       <h2>North Idaho and just over the line</h2>
@@ -205,7 +203,7 @@ import { business } from '../data/site.js';
   </section>
 
   {/* 11. Questions ------------------------------------------------------- */}
-  <section class="section">
+  <section class="section band-cream">
     <div class="wrap wrap--narrow">
       <div class="center section__head">
         <p class="eyebrow">Before you book</p>
@@ -216,7 +214,11 @@ import { business } from '../data/site.js';
   </section>
 
   {/* 12. Closing call to action ------------------------------------------ */}
-  <ClosingCta />
+  <ClosingCta
+    heading="We'd love to hear how we can serve you."
+    line="Every first booking starts with a free meet-and-greet. No deposit needed to talk!"
+    pattern
+  />
 </Base>
 
 <style>
@@ -224,24 +226,25 @@ import { business } from '../data/site.js';
 
   .hero {
     position: relative;
-    min-height: 62svh;
+    min-height: 46svh;
     display: grid;
     place-items: center;
-    padding-block: var(--space-2xl);
+    padding-block: var(--space-xl);
     background: var(--khaki-band);
     overflow: hidden;
   }
 
   /* Darkens the photo just enough that cream text stays readable on top of
      it, whatever photo eventually goes in. */
+  /* A soft glow behind the words so they read clearly over the floral. */
   .hero__scrim {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-      to bottom,
-      rgba(40, 38, 30, 0.44) 0%,
-      rgba(40, 38, 30, 0.28) 45%,
-      rgba(40, 38, 30, 0.5) 100%
+    background: radial-gradient(
+      ellipse 55% 60% at 50% 50%,
+      rgba(78, 72, 54, 0.82) 0%,
+      rgba(78, 72, 54, 0.5) 55%,
+      rgba(40, 38, 30, 0.22) 100%
     );
   }
 
@@ -299,7 +302,7 @@ import { business } from '../data/site.js';
 
   .trust {
     border-bottom: 1px solid var(--hairline);
-    background: var(--warm-white);
+    background: var(--cream);
   }
 
   .trust__list {
@@ -426,6 +429,10 @@ import { business } from '../data/site.js';
   .believe {
     position: relative;
     overflow: hidden;
+  }
+
+  .believe__inner.ivory-card {
+    max-width: 720px;
   }
 
   .believe__inner {
